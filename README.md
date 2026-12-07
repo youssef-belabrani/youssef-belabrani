@@ -16,7 +16,7 @@ Currently **looking for a software development internship in Hangzhou**.
 | [**PhishGuard**](https://github.com/youssef-belabrani/phishguard) | Classifies emails as ham / spam / phishing with a CNN + BiLSTM + Attention model plus 11 security features. 97.67% test accuracy, with explanations for each prediction. | Python · Deep Learning · Flask |
 | [**AI Smart Todo**](https://github.com/youssef-belabrani/ai-smart-todo) (team leader, 5 people) | AI task manager: task analysis, day planner, chat assistant, quiz and flashcard generation. | React · Node.js / Express · MongoDB · Claude API |
 | [**Chinese Culture App**](https://github.com/youssef-belabrani/chinese-culture-app) | Android app about Chinese cuisine (中华美食). | Java · Android |
-| **Student Management System** | Desktop app to manage student records. | Java · Swing · JDBC |
+| [**Student Management System**](https://github.com/youssef-belabrani/student-management-system) | Desktop app to manage student records. | Java · Swing · JDBC |
 | [**A–Z of Artificial Intelligence**](https://github.com/youssef-belabrani/ai-a-z-atlas) | Interactive atlas of 26 AI milestones, from Aristotle to AlphaGo Zero. No frameworks. | HTML · CSS · JavaScript |
 | [**NINENUH CAFÉ**](https://github.com/youssef-belabrani/ninenuh-cafe-website) | Multilingual (English / Khmer) responsive café website with QR code. | HTML · CSS · JavaScript |
 
